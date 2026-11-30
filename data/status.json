@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T00:27:25+00:00",
+  "generated_at": "2026-11-30T15:36:24+00:00",
   "calls": [
     {
       "label": "athlete",
@@ -17,7 +17,7 @@
         "newest": "2026-11-30"
       },
       "http": 200,
-      "bytes": 684392,
+      "bytes": 684391,
       "count": 159
     },
     {
@@ -39,7 +39,7 @@
         "newest": "2026-11-30"
       },
       "http": 200,
-      "bytes": 212186,
+      "bytes": 212182,
       "count": 241
     },
     {
@@ -49,7 +49,7 @@
         "intervals": "true"
       },
       "http": 200,
-      "bytes": 52702,
+      "bytes": 52701,
       "count": 1
     },
     {
