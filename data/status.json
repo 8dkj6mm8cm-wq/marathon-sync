@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T15:36:24+00:00",
+  "generated_at": "2026-12-01T08:34:39+00:00",
   "calls": [
     {
       "label": "athlete",
@@ -13,34 +13,44 @@
       "label": "activities",
       "path": "/athlete/i669726/activities",
       "params": {
-        "oldest": "2026-04-04",
-        "newest": "2026-11-30"
+        "oldest": "2026-04-05",
+        "newest": "2026-12-01"
       },
       "http": 200,
-      "bytes": 684391,
-      "count": 159
+      "bytes": 689018,
+      "count": 160
     },
     {
       "label": "events",
       "path": "/athlete/i669726/events",
       "params": {
-        "oldest": "2026-10-26",
-        "newest": "2027-01-04"
+        "oldest": "2026-10-27",
+        "newest": "2027-01-05"
       },
       "http": 200,
-      "bytes": 119452,
-      "count": 46
+      "bytes": 122336,
+      "count": 47
     },
     {
       "label": "wellness",
       "path": "/athlete/i669726/wellness",
       "params": {
-        "oldest": "2026-04-04",
-        "newest": "2026-11-30"
+        "oldest": "2026-04-05",
+        "newest": "2026-12-01"
       },
       "http": 200,
-      "bytes": 212182,
+      "bytes": 212185,
       "count": 241
+    },
+    {
+      "label": "activity_detail",
+      "path": "/activity/i216820988",
+      "params": {
+        "intervals": "true"
+      },
+      "http": 200,
+      "bytes": 48330,
+      "count": 1
     },
     {
       "label": "activity_detail",
@@ -49,7 +59,7 @@
         "intervals": "true"
       },
       "http": 200,
-      "bytes": 52701,
+      "bytes": 52702,
       "count": 1
     },
     {
@@ -180,16 +190,6 @@
       },
       "http": 200,
       "bytes": 19065,
-      "count": 1
-    },
-    {
-      "label": "activity_detail",
-      "path": "/activity/i207675646",
-      "params": {
-        "intervals": "true"
-      },
-      "http": 200,
-      "bytes": 19341,
       "count": 1
     }
   ],
@@ -848,12 +848,12 @@
     ]
   },
   "summary": {
-    "activities": 159,
-    "events": 46,
+    "activities": 160,
+    "events": 47,
     "wellness": 241,
     "activity_detail": 15,
     "athlete_ok": true,
-    "payload_bytes": 102755
+    "payload_bytes": 106087
   },
   "all_ok": true
 }
