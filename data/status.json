@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T06:08:20+00:00",
+  "generated_at": "2026-12-08T15:35:23+00:00",
   "calls": [
     {
       "label": "athlete",
@@ -17,8 +17,8 @@
         "newest": "2026-12-08"
       },
       "http": 200,
-      "bytes": 724919,
-      "count": 168
+      "bytes": 729522,
+      "count": 169
     },
     {
       "label": "events",
@@ -28,7 +28,7 @@
         "newest": "2027-01-12"
       },
       "http": 200,
-      "bytes": 122433,
+      "bytes": 122443,
       "count": 47
     },
     {
@@ -39,8 +39,18 @@
         "newest": "2026-12-08"
       },
       "http": 200,
-      "bytes": 212184,
+      "bytes": 212182,
       "count": 241
+    },
+    {
+      "label": "activity_detail",
+      "path": "/activity/i219914151",
+      "params": {
+        "intervals": "true"
+      },
+      "http": 200,
+      "bytes": 44948,
+      "count": 1
     },
     {
       "label": "activity_detail",
@@ -868,12 +878,12 @@
     ]
   },
   "summary": {
-    "activities": 168,
+    "activities": 169,
     "events": 47,
     "wellness": 241,
-    "activity_detail": 17,
+    "activity_detail": 18,
     "athlete_ok": true,
-    "payload_bytes": 112722
+    "payload_bytes": 117011
   },
   "all_ok": true
 }
