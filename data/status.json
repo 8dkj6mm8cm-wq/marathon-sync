@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-09T03:48:57+00:00",
+  "generated_at": "2026-12-09T17:58:33+00:00",
   "calls": [
     {
       "label": "athlete",
       "path": "/athlete/i669726",
       "params": {},
       "http": 200,
-      "bytes": 15345,
+      "bytes": 15365,
       "count": 1
     },
     {
@@ -17,8 +17,8 @@
         "newest": "2026-12-09"
       },
       "http": 200,
-      "bytes": 729522,
-      "count": 169
+      "bytes": 736761,
+      "count": 170
     },
     {
       "label": "events",
@@ -28,7 +28,7 @@
         "newest": "2027-01-13"
       },
       "http": 200,
-      "bytes": 122002,
+      "bytes": 122016,
       "count": 47
     },
     {
@@ -39,8 +39,18 @@
         "newest": "2026-12-09"
       },
       "http": 200,
-      "bytes": 212182,
+      "bytes": 212181,
       "count": 241
+    },
+    {
+      "label": "activity_detail",
+      "path": "/activity/i220238399",
+      "params": {
+        "intervals": "true"
+      },
+      "http": 200,
+      "bytes": 46540,
+      "count": 1
     },
     {
       "label": "activity_detail",
@@ -49,7 +59,7 @@
         "intervals": "true"
       },
       "http": 200,
-      "bytes": 44948,
+      "bytes": 44964,
       "count": 1
     },
     {
@@ -59,7 +69,7 @@
         "intervals": "true"
       },
       "http": 200,
-      "bytes": 41607,
+      "bytes": 41623,
       "count": 1
     },
     {
@@ -69,7 +79,7 @@
         "intervals": "true"
       },
       "http": 200,
-      "bytes": 17330,
+      "bytes": 17346,
       "count": 1
     },
     {
@@ -79,7 +89,7 @@
         "intervals": "true"
       },
       "http": 200,
-      "bytes": 8015,
+      "bytes": 8031,
       "count": 1
     },
     {
@@ -89,7 +99,7 @@
         "intervals": "true"
       },
       "http": 200,
-      "bytes": 30330,
+      "bytes": 30346,
       "count": 1
     },
     {
@@ -99,7 +109,7 @@
         "intervals": "true"
       },
       "http": 200,
-      "bytes": 56065,
+      "bytes": 56081,
       "count": 1
     },
     {
@@ -109,7 +119,7 @@
         "intervals": "true"
       },
       "http": 200,
-      "bytes": 15310,
+      "bytes": 15326,
       "count": 1
     },
     {
@@ -119,7 +129,7 @@
         "intervals": "true"
       },
       "http": 200,
-      "bytes": 48330,
+      "bytes": 48346,
       "count": 1
     },
     {
@@ -129,7 +139,7 @@
         "intervals": "true"
       },
       "http": 200,
-      "bytes": 52702,
+      "bytes": 52718,
       "count": 1
     },
     {
@@ -139,7 +149,7 @@
         "intervals": "true"
       },
       "http": 200,
-      "bytes": 48411,
+      "bytes": 48427,
       "count": 1
     },
     {
@@ -149,7 +159,7 @@
         "intervals": "true"
       },
       "http": 200,
-      "bytes": 71798,
+      "bytes": 71814,
       "count": 1
     },
     {
@@ -159,7 +169,7 @@
         "intervals": "true"
       },
       "http": 200,
-      "bytes": 41251,
+      "bytes": 41267,
       "count": 1
     },
     {
@@ -169,7 +179,7 @@
         "intervals": "true"
       },
       "http": 200,
-      "bytes": 47165,
+      "bytes": 47181,
       "count": 1
     },
     {
@@ -179,7 +189,7 @@
         "intervals": "true"
       },
       "http": 200,
-      "bytes": 24790,
+      "bytes": 24806,
       "count": 1
     },
     {
@@ -189,7 +199,7 @@
         "intervals": "true"
       },
       "http": 200,
-      "bytes": 11613,
+      "bytes": 11629,
       "count": 1
     },
     {
@@ -199,7 +209,7 @@
         "intervals": "true"
       },
       "http": 200,
-      "bytes": 59804,
+      "bytes": 59820,
       "count": 1
     },
     {
@@ -209,7 +219,7 @@
         "intervals": "true"
       },
       "http": 200,
-      "bytes": 15384,
+      "bytes": 15400,
       "count": 1
     }
   ],
@@ -250,6 +260,7 @@
       "has_push_subscriptions",
       "height",
       "height_units",
+      "hevy_user_id",
       "huawei_download_wellness",
       "huawei_sync_activities",
       "huawei_upload_workouts",
@@ -549,6 +560,7 @@
       "strain_score",
       "strava_id",
       "stream_types",
+      "strength",
       "sub_type",
       "submax_fatigue_test",
       "tags",
@@ -850,6 +862,7 @@
       "strain_score",
       "strava_id",
       "stream_types",
+      "strength",
       "sub_type",
       "submax_fatigue_test",
       "tags",
@@ -868,12 +881,12 @@
     ]
   },
   "summary": {
-    "activities": 169,
+    "activities": 170,
     "events": 47,
     "wellness": 241,
-    "activity_detail": 17,
+    "activity_detail": 18,
     "athlete_ok": true,
-    "payload_bytes": 113906
+    "payload_bytes": 118000
   },
   "all_ok": true
 }
