@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T07:36:52+00:00",
+  "generated_at": "2026-12-13T19:10:51+00:00",
   "calls": [
     {
       "label": "athlete",
@@ -866,7 +866,7 @@
     "wellness": 241,
     "activity_detail": 16,
     "athlete_ok": true,
-    "payload_bytes": 115856
+    "payload_bytes": 115859
   },
   "all_ok": true
 }
