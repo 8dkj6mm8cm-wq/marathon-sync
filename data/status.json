@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T08:01:43+00:00",
+  "generated_at": "2026-12-14T21:01:04+00:00",
   "calls": [
     {
       "label": "athlete",
@@ -17,8 +17,8 @@
         "newest": "2026-12-14"
       },
       "http": 200,
-      "bytes": 741744,
-      "count": 171
+      "bytes": 745913,
+      "count": 172
     },
     {
       "label": "events",
@@ -39,7 +39,7 @@
         "newest": "2026-12-14"
       },
       "http": 200,
-      "bytes": 212173,
+      "bytes": 212170,
       "count": 241
     },
     {
@@ -851,12 +851,12 @@
     ]
   },
   "summary": {
-    "activities": 171,
+    "activities": 172,
     "events": 47,
     "wellness": 241,
     "activity_detail": 15,
     "athlete_ok": true,
-    "payload_bytes": 111618
+    "payload_bytes": 111683
   },
   "all_ok": true
 }
