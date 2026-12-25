@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T23:04:18+00:00",
+  "generated_at": "2026-12-25T11:36:32+00:00",
   "calls": [
     {
       "label": "athlete",
@@ -13,8 +13,8 @@
       "label": "activities",
       "path": "/athlete/i669726/activities",
       "params": {
-        "oldest": "2026-04-28",
-        "newest": "2026-12-24"
+        "oldest": "2026-04-29",
+        "newest": "2026-12-25"
       },
       "http": 200,
       "bytes": 778001,
@@ -24,22 +24,22 @@
       "label": "events",
       "path": "/athlete/i669726/events",
       "params": {
-        "oldest": "2026-11-19",
-        "newest": "2027-01-28"
+        "oldest": "2026-11-20",
+        "newest": "2027-01-29"
       },
       "http": 200,
-      "bytes": 127167,
+      "bytes": 125665,
       "count": 49
     },
     {
       "label": "wellness",
       "path": "/athlete/i669726/wellness",
       "params": {
-        "oldest": "2026-04-28",
-        "newest": "2026-12-24"
+        "oldest": "2026-04-29",
+        "newest": "2026-12-25"
       },
       "http": 200,
-      "bytes": 212159,
+      "bytes": 212157,
       "count": 241
     },
     {
@@ -180,36 +180,6 @@
       },
       "http": 200,
       "bytes": 17367,
-      "count": 1
-    },
-    {
-      "label": "activity_detail",
-      "path": "/activity/i217766000",
-      "params": {
-        "intervals": "true"
-      },
-      "http": 200,
-      "bytes": 8052,
-      "count": 1
-    },
-    {
-      "label": "activity_detail",
-      "path": "/activity/i217921825",
-      "params": {
-        "intervals": "true"
-      },
-      "http": 200,
-      "bytes": 30367,
-      "count": 1
-    },
-    {
-      "label": "activity_detail",
-      "path": "/activity/i217763124",
-      "params": {
-        "intervals": "true"
-      },
-      "http": 200,
-      "bytes": 56102,
       "count": 1
     }
   ],
@@ -876,9 +846,9 @@
     "activities": 178,
     "events": 49,
     "wellness": 241,
-    "activity_detail": 17,
+    "activity_detail": 14,
     "athlete_ok": true,
-    "payload_bytes": 120532
+    "payload_bytes": 114569
   },
   "all_ok": true
 }
