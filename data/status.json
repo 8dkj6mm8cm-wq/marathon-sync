@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T22:27:33+00:00",
+  "generated_at": "2026-12-28T13:16:35+00:00",
   "calls": [
     {
       "label": "athlete",
@@ -13,34 +13,44 @@
       "label": "activities",
       "path": "/athlete/i669726/activities",
       "params": {
-        "oldest": "2026-05-01",
-        "newest": "2026-12-27"
+        "oldest": "2026-05-02",
+        "newest": "2026-12-28"
       },
       "http": 200,
-      "bytes": 782335,
-      "count": 179
+      "bytes": 786960,
+      "count": 180
     },
     {
       "label": "events",
       "path": "/athlete/i669726/events",
       "params": {
-        "oldest": "2026-11-22",
-        "newest": "2027-01-31"
+        "oldest": "2026-11-23",
+        "newest": "2027-02-01"
       },
       "http": 200,
-      "bytes": 124982,
-      "count": 49
+      "bytes": 122785,
+      "count": 48
     },
     {
       "label": "wellness",
       "path": "/athlete/i669726/wellness",
       "params": {
-        "oldest": "2026-05-01",
-        "newest": "2026-12-27"
+        "oldest": "2026-05-02",
+        "newest": "2026-12-28"
       },
       "http": 200,
-      "bytes": 212152,
+      "bytes": 212154,
       "count": 241
+    },
+    {
+      "label": "activity_detail",
+      "path": "/activity/i228825338",
+      "params": {
+        "intervals": "true"
+      },
+      "http": 200,
+      "bytes": 52984,
+      "count": 1
     },
     {
       "label": "activity_detail",
@@ -170,16 +180,6 @@
       },
       "http": 200,
       "bytes": 44985,
-      "count": 1
-    },
-    {
-      "label": "activity_detail",
-      "path": "/activity/i219049599",
-      "params": {
-        "intervals": "true"
-      },
-      "http": 200,
-      "bytes": 41644,
       "count": 1
     }
   ],
@@ -843,12 +843,12 @@
     ]
   },
   "summary": {
-    "activities": 179,
-    "events": 49,
+    "activities": 180,
+    "events": 48,
     "wellness": 241,
     "activity_detail": 14,
     "athlete_ok": true,
-    "payload_bytes": 114324
+    "payload_bytes": 115399
   },
   "all_ok": true
 }
