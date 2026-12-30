@@ -1,46 +1,56 @@
 {
-  "generated_at": "2026-12-29T23:46:22+00:00",
+  "generated_at": "2026-12-30T11:57:07+00:00",
   "calls": [
     {
       "label": "athlete",
       "path": "/athlete/i669726",
       "params": {},
       "http": 200,
-      "bytes": 15457,
+      "bytes": 15458,
       "count": 1
     },
     {
       "label": "activities",
       "path": "/athlete/i669726/activities",
       "params": {
-        "oldest": "2026-05-03",
-        "newest": "2026-12-29"
+        "oldest": "2026-05-04",
+        "newest": "2026-12-30"
       },
       "http": 200,
-      "bytes": 787093,
+      "bytes": 787665,
       "count": 180
     },
     {
       "label": "events",
       "path": "/athlete/i669726/events",
       "params": {
-        "oldest": "2026-11-24",
-        "newest": "2027-02-02"
+        "oldest": "2026-11-25",
+        "newest": "2027-02-03"
       },
       "http": 200,
-      "bytes": 125669,
+      "bytes": 124897,
       "count": 49
     },
     {
       "label": "wellness",
       "path": "/athlete/i669726/wellness",
       "params": {
-        "oldest": "2026-05-03",
-        "newest": "2026-12-29"
+        "oldest": "2026-05-04",
+        "newest": "2026-12-30"
       },
       "http": 200,
-      "bytes": 212154,
+      "bytes": 212157,
       "count": 241
+    },
+    {
+      "label": "activity_detail",
+      "path": "/activity/i229830486",
+      "params": {
+        "intervals": "true"
+      },
+      "http": 200,
+      "bytes": 63058,
+      "count": 1
     },
     {
       "label": "activity_detail",
@@ -180,16 +190,6 @@
       },
       "http": 200,
       "bytes": 46561,
-      "count": 1
-    },
-    {
-      "label": "activity_detail",
-      "path": "/activity/i219914151",
-      "params": {
-        "intervals": "true"
-      },
-      "http": 200,
-      "bytes": 44985,
       "count": 1
     }
   ],
@@ -858,7 +858,7 @@
     "wellness": 241,
     "activity_detail": 15,
     "athlete_ok": true,
-    "payload_bytes": 117324
+    "payload_bytes": 118937
   },
   "all_ok": true
 }
