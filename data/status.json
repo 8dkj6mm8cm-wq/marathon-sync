@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T23:51:02+00:00",
+  "generated_at": "2027-01-02T11:33:40+00:00",
   "calls": [
     {
       "label": "athlete",
@@ -13,33 +13,33 @@
       "label": "activities",
       "path": "/athlete/i669726/activities",
       "params": {
-        "oldest": "2026-05-06",
-        "newest": "2027-01-01"
+        "oldest": "2026-05-07",
+        "newest": "2027-01-02"
       },
       "http": 200,
-      "bytes": 792205,
-      "count": 181
+      "bytes": 788021,
+      "count": 180
     },
     {
       "label": "events",
       "path": "/athlete/i669726/events",
       "params": {
-        "oldest": "2026-11-27",
-        "newest": "2027-02-05"
+        "oldest": "2026-11-28",
+        "newest": "2027-02-06"
       },
       "http": 200,
-      "bytes": 126051,
-      "count": 50
+      "bytes": 123174,
+      "count": 49
     },
     {
       "label": "wellness",
       "path": "/athlete/i669726/wellness",
       "params": {
-        "oldest": "2026-05-06",
-        "newest": "2027-01-01"
+        "oldest": "2026-05-07",
+        "newest": "2027-01-02"
       },
       "http": 200,
-      "bytes": 212163,
+      "bytes": 212168,
       "count": 241
     },
     {
@@ -170,16 +170,6 @@
       },
       "http": 200,
       "bytes": 39348,
-      "count": 1
-    },
-    {
-      "label": "activity_detail",
-      "path": "/activity/i221242636",
-      "params": {
-        "intervals": "true"
-      },
-      "http": 200,
-      "bytes": 51037,
       "count": 1
     }
   ],
@@ -844,12 +834,12 @@
     ]
   },
   "summary": {
-    "activities": 181,
-    "events": 50,
+    "activities": 180,
+    "events": 49,
     "wellness": 241,
-    "activity_detail": 14,
+    "activity_detail": 13,
     "athlete_ok": true,
-    "payload_bytes": 115710
+    "payload_bytes": 111036
   },
   "all_ok": true
 }
